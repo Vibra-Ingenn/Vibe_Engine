@@ -8,7 +8,17 @@
 
 > **This repository is documentation only.** The Vibe Engine runtime is closed source. Install it from [adeptuscamini.com/download.html](https://adeptuscamini.com/download.html).
 
-Current release: **2.0.0**.
+**Try Vibe Engine live in your browser (free, no sign-up):** [adeptuscamini.com/playground](https://adeptuscamini.com/playground?ref=ghvibeengine)
+
+Current release: **2.1.0**.
+
+## At a glance
+
+- MCP server for Claude Desktop, Cursor, Cline, Windsurf, VS Code
+- REST API on `localhost:8990` for any HTTP client
+- Calls any OpenAI-compatible LLM — Ollama, LM Studio, OpenRouter, OpenAI, Anthropic, Gemini
+- 7 action types: file, HTTP, script, `ai_call`, notify, transform, GUI automation (Windows)
+- Cron scheduling, webhook triggers, encrypted secrets vault, SHA-256 audit receipts
 
 ---
 
